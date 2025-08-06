@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: test-service
+  datasource:
+  # Default (optional, not used directly)
+   url: jdbc:mysql://localhost:3306/ecom
+   username: developer
+   password: password
+
+postgres:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/java-ecom-app
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+mysql:
+  datasource:
+    url: jdbc:mysql://localhost:3306/ecom
+    username: developer
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
